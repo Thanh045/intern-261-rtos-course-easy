@@ -1,10 +1,15 @@
+
 #ifndef LOGGER_TASK_H
 #define LOGGER_TASK_H
 
-/* Consumes sample_queue, batches LOG_BLOCK_SAMPLES samples, writes one
- * UART block (UART_BAUD) at a time. Must finish processing each sample
- * well inside ISR_TO_PROC_DEADLINE_US on average -- the worst case is
- * measured for real in week4/ex3. */
+#include "FreeRTOS.h"
+#include "queue.h"
+
+extern QueueHandle_t processed_queue;
+
+/* Task nhan mau da xu ly tu processed_queue,
+ * gom 16 mau va gui qua UART.
+ */
 void logger_task(void *argument);
 
 #endif /* LOGGER_TASK_H */

@@ -1,0 +1,5 @@
+AI LOGEX4.3
+
+Tại sao khi bật Noise Task priority 3, Idle Task giảm từ 79% xuống 1%, nhưng Processing Task vẫn chiếm khoảng 18% CPU?
+
+Tại sao Processing Task chỉ chiếm 18% CPU nhưng latency worst-case vẫn lên tới 1692,42 µs, vượt deadline 800 µs?

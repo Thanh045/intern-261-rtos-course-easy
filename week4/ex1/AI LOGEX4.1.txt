@@ -1,0 +1,3 @@
+AI LOGEX4.1
+
+Liệu có cần dự phòng một lượng byte không, nếu có để làm gì 
