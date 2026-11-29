@@ -20,12 +20,12 @@ Em chuyển việc đọc I2C từ ISR sang Processing Task để tránh blockin
 | Đại lượng | Dự đoán | Đo được |
 |---|---|---|
 | Khối/giây |25 |25 |
-| Thời gian truyền 1 khối (us) |11.111 us |13.183 us |
+| Thời gian truyền 1 khối (us) |11.111 ms |13.183 ms |
 
 ## 4. Lệch so với dự đoán
 Mỗi mục lệch + nguyên nhân.
 Số khối UART đo được là 25 khối/giây, đúng với dự đoán nên không có sai lệch.
-Thời gian truyền một khối dự đoán là 11111 µs, nhưng đo thực tế là 13183 µs, chênh lệch 2072 µs. Nguyên nhân có thể do thời gian xử lý của thư viện HAL và các ngắt xảy ra trong lúc truyền UART.
+Thời gian truyền một khối dự đoán là 11.111 ms, nhưng đo thực tế là 13.183 ms, chênh lệch 2.072 ms. Nguyên nhân có thể do thời gian xử lý của thư viện HAL và các ngắt xảy ra trong lúc truyền UART.
 
 ## 5. AI_LOG.md
-Xác nhận file tồn tại và đầy đủ: ______
+Xác nhận file tồn tại và đầy đủ: có
